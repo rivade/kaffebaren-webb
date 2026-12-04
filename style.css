@@ -1,0 +1,18 @@
+body {
+    font-family: sans-serif;
+    background-color: #f5f0eb;
+    color: #2c1e16;
+    padding: 40px;
+}
+
+.meny-container {
+    display: flex;
+    gap: 20px;
+}
+
+.meny-kort {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
